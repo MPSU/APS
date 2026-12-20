@@ -29,9 +29,9 @@ module lab_04_tb_CYBERcobra();
   initial begin
     logic [15:0] count_num;
     $display("Test has been started");
-    rst = 1'b1;
+    rst <= 1'b1;
     repeat(2)@(posedge clk);
-    rst = 1'b0;
+    rst <= 1'b0;
     count_num = $urandom_range(5, 10);
     sw_i = count_num;
     repeat(count_num * 2 + 15) begin
