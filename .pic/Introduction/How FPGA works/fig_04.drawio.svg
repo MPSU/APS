@@ -1,6 +1,15 @@
 <svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="363px" height="91px" viewBox="-0.5 -0.5 363 91" content="&lt;mxfile scale=&quot;1&quot; border=&quot;0&quot;&gt;&lt;diagram name=&quot;Страница — 1&quot; id=&quot;gHBXE7B5oa-5G9nuQ7HD&quot;&gt;5Vldk9o2FP01zKQPMLaFvfAIC5tmJp0msw9tnzIyFra6wnJlsZj99dW1JPzJhhSnZDb7Yuno855zda/EjtD9rngvcJb8xiPCRp4TFSO0Gnme67ie+gBy1Ai6m2sgFjQynSrgkb4QO9KgexqRvNFRcs4kzZrghqcp2cgGhoXgh2a3LWfNVTMckw7wuMGsi/5BI5lodObdVfivhMaJXdkNjH0h3jzFgu9Ts97IQ9vyTzfvsJ3LGJonOOKHGoTWI3QvOJe6tCvuCQNuLW163MOZ1tO+BUnlJQOMTs+Y7Y3pC7MxebRkSFKouZaJ3DEFuKqIGY1TVd6oVYhQwDMRkir6FqZhR6MIhi8FyekLDsupHFXPOE1lKY6/HPkrmGsvea4dAKbOpeBP5J4zruZdpTyFWbaUsRbUNdTYDlshRQ0yhr8nfEekOKoupjVAeoTxUd+Z6vqhUhwZmZKa2BbDxsfi08QVz6pgqO6nHXVo//zT0O5OnZvxPu2wTCJ18E2VC5nwmKeYrSt0WZ5mEhkmqz4fOc8Me38TKY8migGxTdlIQeWfZjiU/4LyxDe1VVFrWh1tJY0WEMcq5hXyQMGwsv2sDjnfi42xLdAQmPiqMIIwLOlzM/b10WyGfgJvqgT1XL8pqDtvTiGxiIk0o1pinbZxkX7+BeEKzP2IQ5WRvtvh6bI/PXMKTinKzNcI832nY+xMPISakWlsovSVOo1ttLdD+Habk2slCTqSuB1JmkfokFBJHjNcuulBXSCaQiVc0BeeSmyBtlASzt0QkchDTcedzuadSDTtiUTBAJHorkNbhzVrd+nMn1S0lpSD/SGXku8gaNvLA7Aa4Tw5Udxx9hq//XSquTJYd1fEcKWbEKacVkC/CeMx3XyJsST5hKYlveKLNwD/lu5TIvAmfkcA3+9JBeh6AWa3TAXugKkgV+FV2h78GY6NxkwfWKu6lv6+l4ympD72oZbm1X31ofz70XLM/H/LMfML7mY3yTGzoXKMMwnaKcYdJMO4075JB0039oXYCJwBg5uytl+9wbiIiHbm4J89vKSWblUEuhjO80b7gT5RM7zWrxLcglvGsfougCodjpa1BQF2s6I8IUxtWHWKw3dqw8oqx35+qY8ZbzhjOMuJHlzVlvWNBLH5ajNDrp7VbVD07rf+HFULoIhs9fLwuBgbd12c3PWVRaP++b/d8nMrhBb4kGZ7aVHlDmG7p8JgOzfboAqhX9lhKC7aM4Di7Si5uJFAn4ei/bINN4Vwyoy5RmtkYotOpNASMtVVozYPnISC34JsLmiLCLNUOjpXMdQT68o4N06512XS+U8Ktjwz3EZNKl7j4SwJ35+BI8l7KHBv6Uxvhbsr3OdtnqdrnAnAvpQPuLmyGLz/B8SvPLcHeMehaesdfdd9R8963tHzb39Hq2r147i+Plb/gUDrfwE=&lt;/diagram&gt;&lt;/mxfile&gt;" style="color-scheme: light dark; fill: light-dark(#000000, #ffffff);">
-    <defs/>
-    <g>
+    <defs>
+        <style>@media (prefers-color-scheme: dark) { .preview-contrast { filter: url(#preview-outline); } }</style>
+        <filter id="preview-outline" color-interpolation-filters="sRGB">
+            <feMorphology in="SourceAlpha" operator="dilate" radius="1"/>
+            <feComponentTransfer result="edge"><feFuncA type="linear" slope="4"/></feComponentTransfer>
+            <feFlood flood-color="#0d1117"/>
+            <feComposite in2="edge" operator="in"/>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+    </defs>
+    <g class="preview-contrast">
         <rect x="0" y="25" width="30" height="30" fill="none" stroke="none" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)">
             <switch>

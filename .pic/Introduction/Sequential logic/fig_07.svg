@@ -73,7 +73,16 @@
         fill: light-dark(#00adee, #0084b7);
       }
     </style>
+    <style>@media (prefers-color-scheme: dark) { .preview-contrast { filter: url(#preview-outline); } }</style>
+    <filter id="preview-outline" color-interpolation-filters="sRGB">
+        <feMorphology in="SourceAlpha" operator="dilate" radius="1.6"/>
+        <feComponentTransfer result="edge"><feFuncA type="linear" slope="4"/></feComponentTransfer>
+        <feFlood flood-color="#0d1117"/>
+        <feComposite in2="edge" operator="in"/>
+        <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
+  <g class="preview-contrast">
   <g
      id="g2">
     <polygon
@@ -1188,4 +1197,5 @@
      id="text227"><tspan
        sodipodi:role="line"
        id="tspan227"></tspan></text>
+</g>
 </svg>
